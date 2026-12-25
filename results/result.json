@@ -1,0 +1,17 @@
+{
+ "name": "wslb_cavl",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the classifier-consistent loss",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.9198,
+ "chance": 0.9246,
+ "first10_loss": 2.09367,
+ "last10_loss": 0.09412,
+ "gpu_h": 0.019,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:55",
+ "notes": "CAVL (Zhang et al. 2022): class activation value |z_j - 1| z_j over the candidates picks the label (after 5 % warm-up with uniform candidate weights), cross entropy on it; mean candidate set size 2.92, 4000 steps; seed 777"
+}
